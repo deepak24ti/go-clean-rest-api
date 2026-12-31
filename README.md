@@ -4,7 +4,7 @@ Verified, runnable Go 1.22+ code demos accompanying **Season 01** of the **Syste
 
 Every snippet in this repository is tested with `go vet` / `go test -race` before publishing.
 
-## Episodes Included (Sprint 1 — Weeks 1 & 2)
+## Episodes Included (Sprints 1 & 2)
 
 | Episode | Format | Topic | Folder | Run Command |
 |---|---|---|---|---|
@@ -12,6 +12,10 @@ Every snippet in this repository is tested with `go vet` / `go test -race` befor
 | **S01E02** | Short `9:16` | Pointers & Structs in Go — Visual Memory Map | [`s01_ep02_pointers_structs_memory/`](s01_ep02_pointers_structs_memory/) | `go -C s01_ep02_pointers_structs_memory run .` |
 | **S01E03** | Short `9:16` | The Slice Append Bug That Corrupts Production Data | [`s01_ep03_slice_append_trap/`](s01_ep03_slice_append_trap/) | `go -C s01_ep03_slice_append_trap run .` |
 | **S01L01** | Long `16:9` | How Go Handles 100K Goroutines (Memory Visualized) | [`s01_l01_go_runtime_memory_guide/`](s01_l01_go_runtime_memory_guide/) | `go -C s01_l01_go_runtime_memory_guide test -race -v ./...` |
+| **S01E04** | Short `9:16` | Why Go Interfaces Don't Have an `implements` Keyword | [`s01_ep04_implicit_interfaces/`](s01_ep04_implicit_interfaces/) | `go -C s01_ep04_implicit_interfaces run .` |
+| **S01E05** | Short `9:16` | Channels & `select` Multiplexing Animated | [`s01_ep05_channels_select_flow/`](s01_ep05_channels_select_flow/) | `go -C s01_ep05_channels_select_flow run .` |
+| **S01E06** | Short `9:16` | The Infamous Typed-`nil` Interface Bug in Go | [`s01_ep06_nil_interface_trap/`](s01_ep06_nil_interface_trap/) | `go -C s01_ep06_nil_interface_trap run .` |
+| **S01L02** | Long `16:9` | Go Concurrency & Errors Without Subtle Traps | [`s01_l02_go_concurrency_error_patterns/`](s01_l02_go_concurrency_error_patterns/) | `go -C s01_l02_go_concurrency_error_patterns test -race -v ./...` |
 
 ### Escape Analysis Check (`S01L01`)
 ```bash
